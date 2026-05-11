@@ -1,0 +1,1 @@
+PubViewer.Document.Settings = {"appIdentifier":"33B1FA1FAAA27047A6165C917B500F95","appName":"Momo and the Leopards","backgroundColor":"#EFEEE8","facingPagesInLandscape":false,"lockOrientation":false,"restoreLatestPage":true};
